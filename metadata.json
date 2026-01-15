@@ -1,0 +1,5 @@
+{
+  "name": "StoryForge - Collaborative Story Game",
+  "description": "A Jackbox-inspired collaborative storytelling game where players take turns building an epic tale. Features a host screen for the audience and a mobile-friendly controller for players.",
+  "requestFramePermissions": []
+}
